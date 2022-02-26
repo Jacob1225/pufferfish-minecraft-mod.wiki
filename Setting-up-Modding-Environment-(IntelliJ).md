@@ -17,8 +17,10 @@ _Note: Steps shown were done on Windows 10. Setup on other operating systems may
 # Step 2: Install IntelliJ IDE
 - Download and install [IntelliJ IDEA Community Edition 2021.3.2](https://www.jetbrains.com/idea/download/). (Default installation is acceptable. NOTE: DO NOT CHECK '**Add "bin" folder to the PATH**')
 
+
 # Step 3: Download mod project folder
 - See GitHub repository for the latest mod version
+
 
 # Step 4: Build mod with Gradle
 - Open IntelliJ for the first time and select **Projects** > **Open** > (Find the build.gradle file in the mod directory) Example: **.../pufferfish-minecraft-mod/teamPufferFish/build.gradle** > **OK** > **Open as Project** > **Trust Project**
@@ -36,10 +38,10 @@ _What a successful build should look like:_
 _What a successful build should look like:_
 ![image](https://user-images.githubusercontent.com/97997007/155826586-d1d1293b-1d94-4ea0-84b5-21786466c533.png)
 
-- Double-click '**runClient**' in the same menu to launch Minecraft Forge with mods.
+
+# Step 5: Run mod
+- Double-click '**runClient**' in the same Gradle tab to launch Minecraft Forge 1.12.x with mods. ENJOY!
 
 ![ide_setup2](https://user-images.githubusercontent.com/97997007/155826700-dd5f981f-2a7b-4598-9506-4cd2e66cd80a.png)
-
-- ENJOY!
 
 ![image](https://user-images.githubusercontent.com/97997007/155826743-07483a2a-b68a-4ffd-9487-2a572c497c79.png)
