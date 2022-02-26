@@ -1,5 +1,6 @@
 _Note: Steps shown were done on Windows 10. Setup on other operating systems may differ._
 <br>_This installation guide is for Forge 1.12.2 - 14.23.5.2859. It uses Java JDK 1.8u311 and Eclipse IDE 4.16._
+<br>_If errors occur, check if you have other versions of Java JDK installed (they may conflict). Perform a clean installation of all software._
 
 # Step 1: Install Java JDK
 - Minecraft 1.12.x runs on **Java JDK 1.8**. Download and install [jdk-8u311](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html). (Default installation is acceptable)
