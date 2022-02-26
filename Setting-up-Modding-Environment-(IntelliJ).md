@@ -22,7 +22,7 @@ _Note: Steps shown were done on Windows 10. Setup on other operating systems may
 
 # Step 4: Build mod with Gradle
 - Open IntelliJ for the first time and select **Projects** > **Open** > (Find the build.gradle file in the mod directory) Example: **.../pufferfish-minecraft-mod/teamPufferFish/build.gradle** > **OK** > **Open as Project** > **Trust Project**
-<br> The build could take a couple minutes.
+<br> The builds could take a couple minutes.
 
 ![image](https://user-images.githubusercontent.com/97997007/155826379-6b667364-714e-4b67-8f8e-9a53462ed170.png)
 
