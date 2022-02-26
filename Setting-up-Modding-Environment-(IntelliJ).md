@@ -14,7 +14,7 @@ _Note: Steps shown were done on Windows 10. Setup on other operating systems may
 ![jdk_setup3](https://user-images.githubusercontent.com/97997007/155825972-04e80b75-3d9f-4ec9-8c6d-47c82624a5b8.png)
 
 
-# Step 2: Install IntelliJ IDE
+# Step 2: Installing IntelliJ IDE
 - Download and install [IntelliJ IDEA Community Edition 2021.3.2](https://www.jetbrains.com/idea/download/). (Default installation is acceptable. NOTE: DO NOT CHECK '**Add "bin" folder to the PATH**')
 
 # Step 3: Download mod project folder
