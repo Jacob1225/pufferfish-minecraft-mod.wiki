@@ -5,6 +5,7 @@
 **Design Decisions**
 
 * [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
+* [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
 
 **Getting Started with Minecraft Modding**
 
