@@ -1,0 +1,11 @@
+**Wiki**
+
+* [Home](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki)
+
+**Design Decisions**
+
+* [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
+
+**Getting Started with Minecraft Modding**
+
+* [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
