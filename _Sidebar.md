@@ -2,6 +2,9 @@
 
 * [Home](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki)
 
+**Our Team**
+* [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
+
 **Design Decisions**
 
 * [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
@@ -20,6 +23,3 @@
 **Class Diagrams**
 
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
-
-**Our Team**
-* [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
