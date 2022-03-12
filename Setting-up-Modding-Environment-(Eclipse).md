@@ -51,6 +51,7 @@ Eclipse will choose a default git location under your user account to clone the 
 ![image](https://user-images.githubusercontent.com/32903394/158038609-305cf539-5bd0-4b8d-b03d-586f73fac9f1.png)
 
 It will take some time to clone a local copy on your machine.
+
 ![image](https://user-images.githubusercontent.com/32903394/158038633-55f9deac-23d5-4cfc-85b2-53c7ce78241e.png)
 
 
