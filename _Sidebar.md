@@ -10,6 +10,7 @@
 
 **Getting Started with Minecraft Modding**
 
+* [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
 * [Jira Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-Instructions)
 * [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
