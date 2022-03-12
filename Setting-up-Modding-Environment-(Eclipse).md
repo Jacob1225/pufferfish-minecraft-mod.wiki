@@ -43,6 +43,7 @@ The following steps demonstrate the process in detail:
 ![image](https://user-images.githubusercontent.com/32903394/158038292-a58ded1e-0a63-4132-8bab-3ac4a8b53325.png)
 
 The repository info will be populated in the opened window, you would need to add your Github user name and password and press NEXT
+
 ![image](https://user-images.githubusercontent.com/32903394/158038568-435229b9-f8ac-40ae-8cb8-18b519051732.png)
 
 
