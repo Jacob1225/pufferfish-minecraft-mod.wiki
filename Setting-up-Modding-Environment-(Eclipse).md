@@ -31,6 +31,12 @@ _Make sure the selected JDK matches the one we installed in Step 1:_
 # Step 3: Download mod project folder
 - See GitHub repository for the latest mod version
 
+- Or preferably clone the repository by Eclipse, and then open it as project.
+  Following steps demostrates the process in detail: 
+   zzzzzzzzzzzzzzz
+   zzzzzzzzzzzzzzz
+
+
 
 # Step 4: Build mod with Gradle
 - Launch Eclipse and select a workspace or use the default.
