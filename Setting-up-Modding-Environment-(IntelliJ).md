@@ -1,5 +1,5 @@
 _Note: Steps shown were done on Windows 10. Setup on other operating systems may differ._
-<br>_This installation guide is for Forge 1.12.2 - 14.23.5.2859. It uses Java JDK 1.8u311 and IntelliJ IDEA Community Edition 2021.3.2._
+<br>_This installation guide is for Forge 1.16.5 - 36.2.20. It uses Java JDK 1.8u311 and IntelliJ IDEA Community Edition 2021.3.2._
 _<br> If errors occur, check if you have other versions of Java JDK installed (they may conflict). Perform a clean installation of all software._
 
 # Step 1: Install Java JDK
@@ -46,4 +46,4 @@ _What a successful build should look like:_
 
 ![ide_setup2](https://user-images.githubusercontent.com/97997007/155826700-dd5f981f-2a7b-4598-9506-4cd2e66cd80a.png)
 
-![image](https://user-images.githubusercontent.com/97997007/155826743-07483a2a-b68a-4ffd-9487-2a572c497c79.png)
+![image](https://user-images.githubusercontent.com/97997007/158010616-fb274ad8-cb1b-4ff6-b21d-7ae1d1b46eab.png)
