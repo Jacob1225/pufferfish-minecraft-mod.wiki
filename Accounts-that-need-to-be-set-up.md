@@ -1,6 +1,6 @@
 The following are the tools that our team uses and are required to set up when onboarding:
 
-- **Github**: We use Github as our main repository in storing and modifying the project's codebase. The main repository is https://github.com/ramou/COMP5541TeamPufferfish . However, all code changes will be done in the child repository found here: https://github.com/Jacob1225/pufferfish-minecraft-mod (ask team members for invitation link).
+- **Github**: We use Github as our main repository in storing and modifying the project's codebase. The main repository is https://github.com/ramou/COMP5541TeamPufferfish (this is a private repo and requires an invitation link from the team). However, all code changes will be done in the child repository found here: https://github.com/Jacob1225/pufferfish-minecraft-mod.
 - **Discord**: We use Discord as our main method of communication for quick updates or discussions (ask team members for invitation link)
 - **Google account**: We use Google Drive to share meeting notes, discussions of ideas, and other resources
 https://drive.google.com/drive/folders/1jnth7dN934a9mXnPzofCXq-WLAVgHE02?usp=sharing
