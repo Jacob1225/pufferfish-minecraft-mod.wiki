@@ -1,5 +1,5 @@
 _Note: Steps shown were done on Windows 10. Setup on other operating systems may differ._
-<br>_This installation guide is for Forge 1.12.2 - 14.23.5.2859. It uses Java JDK 1.8u311 and Eclipse IDE 4.16._
+<br>_This installation guide is for Forge 1.16.5 - 36.2.20. It uses Java JDK 1.8u311 and Eclipse IDE 4.16._
 <br>_If errors occur, check if you have other versions of Java JDK installed (they may conflict). Perform a clean installation of all software._
 
 # Step 1: Install Java JDK
@@ -63,5 +63,4 @@ _What a successful build should look like:_
 
 ![ide_setup3_eclipse](https://user-images.githubusercontent.com/97997007/155828805-bbef8c01-6519-48e1-bd4a-126063e2db84.png)
 
-![image](https://user-images.githubusercontent.com/97997007/155828646-4dadcc3d-a312-44c8-b4cc-a278bd444ff3.png)
-
+![image](https://user-images.githubusercontent.com/97997007/158010655-d07403b5-cc9a-4552-b796-a245ada1bdb2.png)
