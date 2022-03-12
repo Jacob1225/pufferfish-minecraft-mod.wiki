@@ -46,6 +46,10 @@ The repository info will be populated in the opened window, you would need to ad
 
 ![image](https://user-images.githubusercontent.com/32903394/158038568-435229b9-f8ac-40ae-8cb8-18b519051732.png)
 
+Eclipse will choose a default git location under your user account to clone the repository, if no change needed press Finish.
+It will take some time to clone a local copy on your machine.
+
+![image](https://user-images.githubusercontent.com/32903394/158038609-305cf539-5bd0-4b8d-b03d-586f73fac9f1.png)
 
 
 # Step 4: Build mod with Gradle
