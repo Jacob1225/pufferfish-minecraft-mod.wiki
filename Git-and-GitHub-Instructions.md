@@ -1,4 +1,4 @@
-Our project uses GitHub to store the code repository. Pull requests are opened when features are ready to be merged into the main branch. Other team member will do a code review before the pull request is closed.
+Our project uses GitHub to store the code repository. Pull requests are opened when features are ready to be merged into the main branch. Other team members must do a code review before the pull request is merged into the main branch.
 
 **Git commands**: [Cheatsheet for git commands](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
 
