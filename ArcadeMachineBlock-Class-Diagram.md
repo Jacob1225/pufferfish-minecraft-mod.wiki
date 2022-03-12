@@ -1,1 +1,2 @@
-![ArcadeMachineBlock Class Diagram](https://user-images.githubusercontent.com/97997007/158030932-ead956fe-bf06-45b7-bf12-2eec0b8d1178.png)
+![ArcadeMachineBlock Class Diagram](https://user-images.githubusercontent.com/97997007/158038248-b49afd5f-7d07-4574-8294-b307e6386b9b.png)
+
