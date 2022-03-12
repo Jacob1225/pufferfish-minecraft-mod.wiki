@@ -4,6 +4,7 @@
 
 **Design Decisions**
 
+* [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
 * [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
 * [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
 
