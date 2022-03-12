@@ -12,3 +12,4 @@
 
 * [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
 * [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
+* [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
