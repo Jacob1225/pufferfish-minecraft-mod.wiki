@@ -29,7 +29,10 @@ _Make sure the selected JDK matches the one we installed in Step 1:_
 
 
 # Step 3: Download mod project folder
-- See GitHub repository for the latest mod version
+- See GitHub repository for the latest mod version, download the main in ZIP format on your machine. 
+![image](https://user-images.githubusercontent.com/32903394/158038405-52ce340f-0e92-44cd-be42-31e6e4c857df.png)
+
+Un-zip the folder in your work directory and import the project [Step 4]
 
 - Or preferably clone the repository by Eclipse, and then open it as a project.
   The following steps demonstrate the process in detail: 
