@@ -36,12 +36,13 @@ _Make sure the selected JDK matches the one we installed in Step 1:_
 Un-zip the folder in your work directory and import the project [Step 4]
 
 - Or preferably clone the repository by Eclipse, and then open it as a project.
-  The following steps demonstrate the process in detail: 
-  On the Eclipse under Git repository tab, select "Clone a Git Repository"
+The following steps demonstrate the process in detail: 
+1. Copy the repository in your clipboard.
+2. On the Eclipse under Git repository tab, select "Clone a Git Repository"
   
 ![image](https://user-images.githubusercontent.com/32903394/158038292-a58ded1e-0a63-4132-8bab-3ac4a8b53325.png)
 
-
+The repository info will be populated in the opened window, you would need to add your Github user name and password and press NEXT
 
 
 
