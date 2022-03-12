@@ -31,10 +31,13 @@ _Make sure the selected JDK matches the one we installed in Step 1:_
 # Step 3: Download mod project folder
 - See GitHub repository for the latest mod version
 
-- Or preferably clone the repository by Eclipse, and then open it as project.
-  Following steps demostrates the process in detail: 
-   zzzzzzzzzzzzzzz
-   zzzzzzzzzzzzzzz
+- Or preferably clone the repository by Eclipse, and then open it as a project.
+  The following steps demonstrate the process in detail: 
+  On the Eclipse under Git repository tab, select "Clone a Git Repository"
+  
+![image](https://user-images.githubusercontent.com/32903394/158038292-a58ded1e-0a63-4132-8bab-3ac4a8b53325.png)
+
+
 
 
 
