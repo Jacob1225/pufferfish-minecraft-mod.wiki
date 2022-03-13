@@ -6,6 +6,7 @@
 
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
 * [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
+* [Outline of Our Scrum Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Outline-of-Our-Scrum-Framework)
 
 **Design Decisions**
 
