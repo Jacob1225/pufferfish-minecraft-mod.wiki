@@ -23,3 +23,7 @@
 **Class Diagrams**
 
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
+
+**Testing**
+
+* [MCJunitLib](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
