@@ -1,5 +1,3 @@
-# Outline of Our Scrum Framework
-
 - Using modification of Scrum
 - Sprint duration: 2 week
 - Stand up meeting: 1/week, Tuesday after class
