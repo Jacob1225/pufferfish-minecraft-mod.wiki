@@ -22,6 +22,7 @@
 
 **Class Diagrams**
 
+* [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
 
 **Testing**
