@@ -29,3 +29,4 @@
 **Testing**
 
 * [MCJunitLib as a Testing Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
+* [Automated Testing with CircleCi](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Automated-Testing-with-CircleCi)
