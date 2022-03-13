@@ -3,7 +3,9 @@
 * [Home](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki)
 
 **Our Team**
+
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
+* [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
 
 **Design Decisions**
 
