@@ -1,7 +1,7 @@
-- Using modification of Scrum
+- Using modification of Scrum agile framework
 - Sprint duration: 2 week
-- Stand up meeting: 1/week, Tuesday after class
-- Communication methods: Discord, meetings throughout the week in smaller groups
+- Stand up meeting: 1/week, Tuesday after class on Zoom
+- Communication methods: Discord and meetings throughout the week in smaller groups
 - Pair programming (paired based on experience)
 - Allow roles to be switched based on preference (during later iterations)
 - Every team member contributes to documentation
