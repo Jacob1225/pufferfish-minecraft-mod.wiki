@@ -10,7 +10,7 @@
 
 **The Mod**
 
-* [How to Use our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
+* [How to Use Our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
 
 **Design Decisions**
 
