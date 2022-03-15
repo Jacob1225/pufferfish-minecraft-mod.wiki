@@ -8,6 +8,10 @@
 * [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
 * [Outline of Our Scrum Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Outline-of-Our-Scrum-Framework)
 
+**The Mod**
+
+* [How to Use our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
+
 **Design Decisions**
 
 * [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
