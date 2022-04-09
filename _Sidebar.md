@@ -28,10 +28,12 @@
 * [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
 * [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
 
-**Class Diagrams**
+
+**Architecture and Class Diagrams**
 
 * [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
+* [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
 
 **Testing**
 
