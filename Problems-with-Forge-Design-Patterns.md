@@ -2,4 +2,6 @@ The Forge codebase was completely new to all the developers. Understanding the e
 
 Overall, it was difficult at the beginning of development. However, as we understood the Forge design patterns, it became easier to implement our code.
 
-Two major design patterns that we adapted to was the _**Architectural Pattern**_ and _**Observer Pattern**_ (both described in the wiki on separate pages)
+Two major design patterns that we adapted from Forge were the _**Architectural Pattern**_ and _**Observer Pattern**_ (both described in the wiki on separate pages)
+
+Additionally, because we learned about design patterns after most of the implementation was done, we did not utilize other design patterns as much as the two mentioned. For example, it might have been helpful to utilize a Protected Variation pattern to utilize interfaces to provide data encapsulation and information hiding in our own methods. Although this pattern is slightly used in Forge, we would have liked to adapt our own interfaces early in development using this pattern to help avoid instability within the core game.
