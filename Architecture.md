@@ -1,4 +1,4 @@
-## Architectural Representation
+# Architectural Representation
 This page summarizes the architecture from multiple views. To represent the Space Invaders mod, we decided to follow the N+1 View Model. These include:
 1.	Logical view
 2.	Process view
