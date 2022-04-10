@@ -1,6 +1,10 @@
 # Step 1: Creating the .jar file for the mod
 
-In your project directory and IDE (either Eclipse or IntelliJ), execute the command .\gradlew build. It will run through the build process and if you open your file explorer and navigate to your project directory, you will find a new folder called ‘build’. Go to build/libs/mod_name.jar. Can rename the .jar file to something more official.
+In your project directory and IDE (either Eclipse or IntelliJ), execute the command .\gradlew build. 
+
+![image](https://user-images.githubusercontent.com/97997007/162633678-9cd59b89-8982-4b60-a874-6aa510f55d68.png)
+
+It will run through the build process and if you open your file explorer and navigate to your project directory, you will find a new folder called ‘build’. Go to build/libs/pufferfish-1.0.jar. Can rename the .jar file to something more official.
 
 https://www.youtube.com/watch?v=zEMV1DOQolY&ab_channel=ModdingbyKaupenjoe
 
