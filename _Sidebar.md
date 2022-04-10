@@ -35,6 +35,9 @@
 * [Deploying Mod on CurseForge](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deploying-Mod-on-CurseForge)
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
 
+**Design Patterns**
+
+
 **Architecture and Class Diagrams**
 
 * [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
