@@ -1,7 +1,7 @@
 # Architectural Patterns
 
-The main focus of the arcade machine mod requires the use of a graphical user interface (GUI). Because of this, we must use (or inherit) any GUI classes that are currently being used by Minecraft Forge. One of which is the **Screen **class, which has all the necessary methods to have a GUI screen.
+The main focus of the arcade machine mod requires the use of a graphical user interface (GUI). Because of this, we must use (or inherit) any GUI classes that are currently being used by Minecraft Forge. One of which is the **Screen** class, which has all the necessary methods to have a GUI screen.
 
 The class is absolutely necessary for making any advancements to the mod. Minecraft Forge uses the Screen class which is an architectural pattern for all other classes that use some GUI. Therefore, the team will need to adapt to such a pattern and understand all necessary methods within that class to build our project.
 
-Therefore, there is a **Screen pattern** which helps address and solves any requirements regarding the user interface of the game, from start to finish.
+Therefore, there is a **Screen pattern** which helps address and solve any requirements regarding the user interface of the game, from start to finish.
