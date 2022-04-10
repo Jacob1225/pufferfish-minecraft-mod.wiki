@@ -1,0 +1,2 @@
+We rate ourselves as Beyond Expectations. By having a proper workflow, we were able to smoothly merge code into the main branch without any major game-breaking bugs. Having proper control from end-to-end, starting from the creating of a story/task in Jira to merging the code into the main branch allowed for the game to progress without any major setbacks. Every pull request was reviewed and approved by another developer before the feature was merged into the main branch. 
+
