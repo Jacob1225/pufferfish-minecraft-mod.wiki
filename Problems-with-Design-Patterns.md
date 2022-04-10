@@ -1,0 +1,3 @@
+Minecraft Forge code base was completely new to all the developers. Understanding the existing classes and methods was a challenge, but was also a necessity in knowing which direction the game will go. Knowing the relevant classes helped progressed the mod along. By understanding the existing classes, it became easier to create the mod and know how to adapt to the existing methods. We were able to adapt those methods to our cases and either override the existing methods or create new ones to match our use cases.
+
+Overall, it was difficult at the beginning of development. However, as we understood the Forge design patterns, it became easier to implement our code.
