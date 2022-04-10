@@ -40,3 +40,4 @@
 * [Testing Decision Making Process](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Decision-Making-Process)
 * [MCJunitLib as a Testing Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
 * [Automated Testing with CircleCi](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Automated-Testing-with-CircleCi)
+* [Acceptance Testing](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Acceptance-Testing)
