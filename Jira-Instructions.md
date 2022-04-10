@@ -3,7 +3,7 @@ Getting started with Jira tutorial: https://www.atlassian.com/software/jira/guid
 
 * Receive an email invitation to the project.
 
-* Check your assigned tasks under "issues".
+* Check your assigned tasks under "issues" on the side bar on the left.
 
 * Start working on your tasks and update the team using the comment section under the relevant issue.
 
