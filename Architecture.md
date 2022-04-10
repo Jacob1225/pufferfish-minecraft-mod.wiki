@@ -1,6 +1,8 @@
 ## Logical View
 Sequence diagram:
 
+![image](https://user-images.githubusercontent.com/63020204/162642567-a9af012a-ac81-4176-8e9e-0e4d6308a31b.png)
+
 
 ## Process View
 Activity diagram:
