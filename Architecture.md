@@ -5,6 +5,7 @@ This page summarizes the architecture from multiple views. To represent the Spac
 3.	Development view
 4.	Deployment view
 5.	Use-Case view
+
 Why it is important: An architectural view describes the system architecture from a particular perspective. It is a complete and useful learning aid for current and new team members. 
 
 ## Logical View
