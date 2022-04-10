@@ -32,6 +32,7 @@
 * [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
 * [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
 * [Deploying Mod on CurseForge](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deploying-Mod-on-CurseForge)
+* [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
 
 **Architecture and Class Diagrams**
 
