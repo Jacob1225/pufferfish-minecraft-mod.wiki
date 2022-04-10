@@ -36,7 +36,7 @@
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
 
 **Design Patterns**
-* [Problems with Forge Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Problems-with-Design-Patterns)
+* [Problems with Forge Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Problems-with-Forge-Design-Patterns)
 * [Architectural Pattern](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architectural-Design-Pattern)
 * [Gang of Four Pattern - Observer](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Gang-of-Four-Pattern---Observer)
 
