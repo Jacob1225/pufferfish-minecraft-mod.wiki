@@ -37,6 +37,7 @@
 
 **Design Patterns**
 * [Architectural Pattern](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architectural-Design-Pattern)
+* [Gang of Four Pattern - Observer](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Gang-of-Four-Pattern---Observer)
 
 **Architecture and Class Diagrams**
 
