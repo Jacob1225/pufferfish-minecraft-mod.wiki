@@ -27,6 +27,8 @@ _**Requires 9 Prize Tickets. Items must be placed in the correct order to craft 
 
 4. Right-click interact with the Arcade Machine again to open up the Space Invaders game. Controls are `A` to move left, `D` to move right, and `Spacebar` to shoot bullets. Get the highest score you can! You can press `P` to pause and `Esc` to quit the game.
 
+![image](https://user-images.githubusercontent.com/97997007/162644961-2a985de9-235e-4ee3-8c80-5ea121d074da.png)
+
 5. Once you have finished playing and closed the game, you can right-click interact with the Arcade Machine again to see if you got a high enough score to get a Prize Ticket. You can use the Prize Ticket as crafting material for a nice custom trophy item! Try using it on mobs to see what it does! Have fun!!!
 
 ![image](https://user-images.githubusercontent.com/97997007/162643356-f18fff5e-d17a-4d21-b686-8e81b12993ec.png)
