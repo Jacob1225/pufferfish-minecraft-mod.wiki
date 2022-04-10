@@ -1,0 +1,30 @@
+# Step 1: Creating the .jar file for the mod
+
+In your project directory and IDE (either Eclipse or IntelliJ), execute the command .\gradlew build. It will run through the build process and if you open your file explorer and navigate to your project directory, you will find a new folder called ‘build’. Go to build/libs/mod_name.jar. Can rename the .jar file to something more official.
+
+https://www.youtube.com/watch?v=zEMV1DOQolY&ab_channel=ModdingbyKaupenjoe
+
+# Step 2: Uploading to CurseForge
+
+_This step will take some time to get approved by moderators._
+
+Go to CurseForge (https://www.curseforge.com/minecraft/mc-mods). Create an account if not done already. Click on “Start Project” button. Fill out form details and submit.
+
+**Details:**
+
+Select Game: “Minecraft”
+
+Select a Category: “Mods”
+
+Name, summary, description, categories: Details about mod
+
+Project License: “All Rights Reserved” (????)
+
+Logo image: 400px by 400px
+
+![image](https://user-images.githubusercontent.com/97997007/162602053-e19aa853-e344-467f-99e4-bbe4df2146a2.png)
+
+# Step 3: Running mod on Minecraft
+
+Follow these steps:
+https://www.windowscentral.com/minecraft-java-edition-guide-how-to-install-mods
