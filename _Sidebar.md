@@ -2,6 +2,12 @@
 
 * [Home](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki)
 
+**Setting up Accounts**
+* [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
+* [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
+* [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
+* [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
+
 **Our Team**
 
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
@@ -22,15 +28,10 @@
 * [Discord for teams communications](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Discord-for-teams-communications)
 
 **Implementation**
-
-* [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
 * [Jira Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-Instructions)
 * [Connecting Jira to Github](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Connecting-Jira-to-Github)
 * [Implementation Workflow](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Implementation-Workflow)
-* [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
-* [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
-* [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
 * [Deploying Mod on CurseForge](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deploying-Mod-on-CurseForge)
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
 
