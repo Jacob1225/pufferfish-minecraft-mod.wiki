@@ -36,7 +36,7 @@
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
 
 **Design Patterns**
-
+* [Architectural Pattern](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architectural-Design-Pattern)
 
 **Architecture and Class Diagrams**
 
