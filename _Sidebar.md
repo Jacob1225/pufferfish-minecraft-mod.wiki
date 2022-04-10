@@ -41,3 +41,4 @@
 * [MCJunitLib as a Testing Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
 * [Automated Testing with CircleCi](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Automated-Testing-with-CircleCi)
 * [Acceptance Testing](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Acceptance-Testing)
+* [Self-Evaluation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Self-Evalutation)
