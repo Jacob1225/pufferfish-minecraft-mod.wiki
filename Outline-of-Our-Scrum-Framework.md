@@ -33,3 +33,8 @@ Since we would have a couple useable features implemented after every sprint, we
 
 ### Pair programming
 Although Agile does not formally implement pair programming, we took inspiration from Extreme Programming. We found that our team dynamics and personalities would fit well for pair programming. We have about half the team with a lot of work experience in Java programming, and then the other half had slightly less programming experience. To enable everyone to fully participate and gain more experiences, we paired a more experienced person with a less experienced person and also took into consideration the schedules and personalities of the pair when forming them. Reflecting back on this discussion, it was a very good idea since it helped with team morale, allowed more collaboration within the team, facilitated communications and follow ups when people could not make it to a meeting, and helped with code review.
+
+## Documentation
+In Milestone 1, the approach to documentation we decided to take was to prioritize development and leave the documentation to afterwards. We found that this was not the best approach since this meant that during development, some overlapping concepts would need to be re-explained to other group members instead of redirecting them to a documentation of the concept.
+
+For Milestone 2, since the development started to have more steady process, we took a documentation-first approach. Document decisions and planning first and as well during the development process. This helped with having better information flow among the team.
