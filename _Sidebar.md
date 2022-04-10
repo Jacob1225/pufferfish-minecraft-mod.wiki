@@ -21,7 +21,7 @@
 * [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
 * [Discord for teams communications](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Discord-for-teams-communications)
 
-**Getting Started with Minecraft Modding**
+**Implementation**
 
 * [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
