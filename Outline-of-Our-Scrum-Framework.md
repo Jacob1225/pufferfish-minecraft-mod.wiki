@@ -14,7 +14,7 @@
 ## Deciding roles:
 Roles were decided based on the results from each member filling out the [survey](https://forms.gle/169FAgZTiYiA12YC6). New members would also fill out the survey when onboarding.
 
-## Why we chose Scrum and further modified it
+## Why Scrum was a good choice?
 We decided to use Scrum as a reference for our group framework because we believed it fit the best with the project and our team members. 
 
 ### Quicker release of a useable product to users and customers
