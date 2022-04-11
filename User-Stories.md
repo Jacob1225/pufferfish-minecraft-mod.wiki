@@ -1,6 +1,6 @@
 User stories are collected from the group during sprint planning meetings and throughout the sprint when we feel that additional features could be added. External input from “potential consumers” (i.e. friends who play Minecraft) was also collected to further add to the user stories. They were used as a guideline on how we plan our Jira epics.
 
-Milestone 2: A highlighted addition to the requirements approach was that we started getting more input from people outside of our development team. Some of our team members showed our mod to friends who play Minecraft and asked them to try out the mod and give feedback on existing features or features that they would like to see added. From these customer opinions we were able to have a better understanding of what would be considered a high priority feature from the customer's point of view.
+**Milestone 2:** A highlighted addition to the requirements approach was that we started getting more input from people outside of our development team. Some of our team members showed our mod to friends who play Minecraft and asked them to try out the mod and give feedback on existing features or features that they would like to see added. From these customer opinions we were able to have a better understanding of what would be considered a high priority feature from the customer's point of view.
 
 ## User story 1 - 
 As a Minecraft player
