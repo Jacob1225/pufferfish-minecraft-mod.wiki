@@ -2,12 +2,6 @@
 
 * [Home](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki)
 
-**Setting up Accounts**
-* [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
-* [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
-* [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
-* [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
-
 **People, Process, and Roles**
 
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
@@ -20,12 +14,11 @@
 * [How to Use Our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
 * [User Stories](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/User-Stories)
 
-**Design Decisions**
+**Architecture and Class Diagrams**
 
-* [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
-* [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
-* [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
-* [Discord for teams communications](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Discord-for-teams-communications)
+* [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
+* [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
+* [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
 
 **Implementation**
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
@@ -42,15 +35,22 @@
 * [Gang of Four Pattern - Observer](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Gang-of-Four-Pattern---Observer)
 * [Self Evaluation - Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Design-Patterns)
 
-**Architecture and Class Diagrams**
-
-* [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
-* [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
-* [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
-
 **Testing**
 * [Testing Decision Making Process](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Decision-Making-Process)
 * [MCJunitLib as a Testing Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
 * [Automated Testing with CircleCi](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Automated-Testing-with-CircleCi)
 * [Acceptance Testing](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Acceptance-Testing)
 * [Self-Evaluation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Self-Evalutation)
+
+**Onboarding**
+* [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
+* [Setting up Modding Environment (Eclipse)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(Eclipse))
+* [Setting up Modding Environment (IntelliJ)](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Setting-up-Modding-Environment-(IntelliJ))
+* [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
+
+**Decisions for Tools**
+
+* [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
+* [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
+* [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
+* [Discord for teams communications](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Discord-for-teams-communications)
