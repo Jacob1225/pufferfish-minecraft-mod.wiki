@@ -13,6 +13,7 @@
 
 * [How to Use Our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
 * [User Stories](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/User-Stories)
+* [Self Evaluation - Requirements](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation-Requirements)
 
 **Architecture and Class Diagrams**
 
