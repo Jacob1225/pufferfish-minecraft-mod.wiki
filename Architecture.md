@@ -1,5 +1,5 @@
 # Architectural Representation
-This page summarizes the architecture from multiple views. To represent our mod, we decided to follow the N+1 View Model, which includes: 
+This page summarizes the architecture from multiple views. To represent our mod, we decided to follow the 4+1 View Model, which includes: 
 
 1.	Logical view: Shows the conceptual organization of the mod. 
 2.	Process view: Illustrates how the mod processes communicate.
