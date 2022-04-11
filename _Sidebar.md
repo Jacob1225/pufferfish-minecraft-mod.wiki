@@ -16,9 +16,10 @@
 
 **Architecture and Class Diagrams**
 
+* [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
 * [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
-* [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
+
 
 **Implementation**
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
