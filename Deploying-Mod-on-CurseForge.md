@@ -2,7 +2,7 @@ _Our mod has been successfully deployed on CurseForge and is waiting for approva
 
 ![image](https://user-images.githubusercontent.com/97997007/162649262-8a8133ef-50c0-4e21-90a1-5276a7f83c68.png)
 
-![image](https://user-images.githubusercontent.com/97997007/162649280-3b01c057-9190-4190-a3e6-54a87191125a.png)
+![image](https://user-images.githubusercontent.com/97997007/162649362-cadb610b-0eb6-4953-930d-7ed2aea4c593.png)
 
 # Step 1: Creating the .jar file for the mod
 
