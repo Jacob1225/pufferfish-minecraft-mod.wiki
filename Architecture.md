@@ -10,13 +10,12 @@ Why it is important: An architectural view describes the system architecture fro
 
 ## Logical View
 Sequence diagram:
-
-![image](https://user-images.githubusercontent.com/63020204/162642567-a9af012a-ac81-4176-8e9e-0e4d6308a31b.png)
-
 There are 4 main objects in the game: the player, the tank, aliens, and the game itself. 
 The game will start by pressing on start which will create aliens and the tank. 
 There are then alternatives presented to the player as to which direction they would like to move in. By pressing on the left or right arrows, the player can control the movement of the tank. 
 There are also alternatives in terms of shooting. The player may choose to shoot bullets from the tank by pressing on the space key. If a bullet reaches an alien, the score of the game is increased. Meanwhile, aliens are also shooting bullets which if reach the tank, will decrease the score of the game.
+
+![image](https://user-images.githubusercontent.com/63020204/162642567-a9af012a-ac81-4176-8e9e-0e4d6308a31b.png)
 
 ## Process View
 Activity diagram:
