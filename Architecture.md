@@ -44,6 +44,7 @@ The Minecraft servers contain the front-end servers which constantly communicate
 This package diagram illustrates the organization and dependencies between the different packages inside the source folder. The java/com/project/Pufferfish package initiates the building process for the packages associated with the Invaders Mod. This file layout acts as a guide for new team members who look for particular source files of the code. For more information on how the mod packages interact with each other, please see the Mod Class Diagram page.
 
 ## Use-Case View
+![Use-Case View](https://user-images.githubusercontent.com/53273726/162810192-a9481763-de7e-4100-81e4-c90c7a9b86f8.png)
 
 Our complete use cases are available here: https://docs.google.com/document/d/1qleT9wAu4jjKoADS8OooevKP6lCNfsGwfMY8pSBfAt0/edit
 
