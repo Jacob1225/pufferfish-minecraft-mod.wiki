@@ -1,5 +1,7 @@
 _Our mod has been successfully deployed on CurseForge and is waiting for approval by the moderators. The instructions used are below._
 
+https://www.curseforge.com/minecraft/mc-mods/space-invaders
+
 ![image](https://user-images.githubusercontent.com/97997007/162649262-8a8133ef-50c0-4e21-90a1-5276a7f83c68.png)
 
 ![image](https://user-images.githubusercontent.com/97997007/162649362-cadb610b-0eb6-4953-930d-7ed2aea4c593.png)
