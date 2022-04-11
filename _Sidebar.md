@@ -7,7 +7,7 @@
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
 * [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
 * [Outline of Our Scrum Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Outline-of-Our-Scrum-Framework)
-* [Self Evaluation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/People,-Process,-Roles-Self-Evaluation)
+* [Self Evaluation - People, Process, Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/People,-Process,-Roles-Self-Evaluation)
 
 **The Mod (Requirements)**
 
@@ -43,7 +43,7 @@
 * [MCJunitLib as a Testing Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/MCJunitLib-as-a-Minecraft-Testing-Tool)
 * [Automated Testing with CircleCi](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Automated-Testing-with-CircleCi)
 * [Acceptance Testing](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Acceptance-Testing)
-* [Self-Evaluation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Self-Evalutation)
+* [Self-Evaluation - Testing](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Self-Evalutation)
 
 **Onboarding**
 * [Accounts that need to be setup](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Accounts-that-need-to-be-set-up)
