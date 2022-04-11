@@ -1,3 +1,7 @@
+# Our mod has been successfully deployed on CurseForge and is waiting for approval by the moderators. The instructions used are below.
+
+
+
 # Step 1: Creating the .jar file for the mod
 
 In your project directory and IDE (either Eclipse or IntelliJ), execute the command .\gradlew build. 
