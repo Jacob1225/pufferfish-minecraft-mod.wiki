@@ -46,7 +46,7 @@ This package diagram illustrates the organization and dependencies between the d
 ## Use-Case View
 ![Use-Case View](https://user-images.githubusercontent.com/53273726/162810192-a9481763-de7e-4100-81e4-c90c7a9b86f8.png)
 
-Our complete use cases are available here: https://docs.google.com/document/d/1qleT9wAu4jjKoADS8OooevKP6lCNfsGwfMY8pSBfAt0/edit
+Our complete use cases are available here: https://docs.google.com/document/d/1qleT9wAu4jjKoADS8OooevKP6lCNfsGwfMY8pSBfAt0/edit?usp=sharing 
 
 The most architecturally significant use case is _Using the Space Invaders Mod_. This use case represents a complete description of the player interaction with the mod itself which guided how the team worked on the different features. It goes from collecting the game tokens, to collecting prize tickets after scoring a high score on the Space Invaders game. 
 
