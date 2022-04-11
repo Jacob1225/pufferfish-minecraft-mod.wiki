@@ -18,6 +18,7 @@
 
 * [Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architecture)
 * [Invaders Mod Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Mod-Class-Diagram)
+* [Invaders Game Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Invaders-Game-Class-Diagram)
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
 
 
