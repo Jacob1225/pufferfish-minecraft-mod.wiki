@@ -15,7 +15,7 @@
 * [Outline of Our Scrum Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Outline-of-Our-Scrum-Framework)
 * [Self Evaluation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/People,-Process,-Roles-Self-Evaluation)
 
-**The Mod**
+**The Mod (Requirements)**
 
 * [How to Use Our Mod](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/How-to-Use-Our-Mod)
 * [User Stories](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/User-Stories)
