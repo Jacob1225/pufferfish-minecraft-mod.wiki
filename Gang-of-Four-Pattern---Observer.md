@@ -1,5 +1,3 @@
-# Gang of Four Pattern - Observer
-
 The _**Observer Pattern**_ (one of the Gang of Four patterns) was used in our mod. This pattern has subscribers that listen and register events caused by a publisher.
 
 In our mod, there is an interaction between the user and the arcade machine. If the user hits the arcade machine block, a container will open up. This interaction causes an event to be triggered and is passed to the machine block class, which will register the event and open the container class. If the user inputs and then insert a token, another event is fired to register to this event. This allows client-side interaction for the game to work. The container class that is built-in Forge allows us to have events triggering in sequence for the user to interact with the block.
