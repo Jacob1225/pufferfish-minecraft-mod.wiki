@@ -23,3 +23,14 @@ Activity diagram:
 ## Development View
 
 
+## Deployment View
+
+![Deployment View](https://user-images.githubusercontent.com/97997007/162654437-1f850f97-8a71-4943-bd23-c4c0944e45e2.png)
+
+The **device node** is the physical computer that is going to execute the Minecraft game and .jar file.
+
+The **artifact** is the ourmod.jar file on the device node, which is an executable of our Minecraft mod.
+
+The **communication path** is the Forge API that makes a network connection between the physical computer and the Minecraft front-end servers.
+
+The Minecraft servers contain the front-end servers which constantly communicate back and forth with the databases.
