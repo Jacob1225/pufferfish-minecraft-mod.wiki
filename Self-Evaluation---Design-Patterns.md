@@ -1,0 +1,1 @@
+Overall, we rate this section as Meets Expectations. We used some of the design patterns within Forge, but we could have implemented more design patterns for some of our own methods. This could have been done before starting the project. This area was also documented towards the end when most of our key features were already implemented.
