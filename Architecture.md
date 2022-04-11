@@ -7,7 +7,7 @@ This page summarizes the architecture from multiple views. To represent our mod,
 4.	Deployment view: Describes the connections between the mod and the physical computer.
 5.	Use-Case view: Summarizes the most architecturally significant use cases.
 
-Why it is important: An architectural view describes the system architecture from a particular perspective. It is a complete and useful learning aid for current and new team members. 
+Why it is important: An architectural view describes the mod from a particular perspective. It is a complete and useful learning aid for current and new team members. 
 
 
 ## Logical View
