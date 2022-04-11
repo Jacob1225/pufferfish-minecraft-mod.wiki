@@ -3,8 +3,8 @@ This page summarizes the architecture from multiple views. To represent our mod,
 
 1.	Logical view: Shows the conceptual organization of the mod. 
 2.	Process view: Illustrates how the mod processes communicate.
-3.	Implementation view: Summarizes the organization of the code, library and resources.
-4.	Deployment view: Describes the connections between the mod and the physical computer.
+3.	Deployment view: Describes the connections between the mod and the physical computer.
+4.	Implementation view: Summarizes the organization of the code, library and resources.
 5.	Use-Case view: Summarizes the most architecturally significant use cases.
 
 Why it is important: An architectural view describes the mod from a particular perspective. It is a complete and useful learning aid for current and new team members. 
