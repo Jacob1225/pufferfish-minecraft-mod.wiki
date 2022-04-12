@@ -16,13 +16,19 @@ After making notes during the sprint planning meeting, we formalize the tasks by
 
 **Issues View:**
 
+Link to original image: https://drive.google.com/file/d/1l5plUYjqHe8SMosBcDPxtc-RGzx9kl3_/view?usp=sharing
+
 ![image](https://user-images.githubusercontent.com/97997007/163000067-568640c6-9323-48e5-89a5-6f1cd090e930.png)
 
 **Progress View:**
 
+Link to original image: https://drive.google.com/file/d/16n6v5iojENkC4E9XRSk1DDenZNzPad7m/view?usp=sharing
+
 ![image](https://user-images.githubusercontent.com/97997007/163000331-4883585d-bfa6-4848-9799-8169310f20c1.png)
 
 **What an individual issue looks like:**
+
+Link to original image: https://drive.google.com/file/d/1ZVitGiJXGZ-2A7APU5ZAyHqyGEZ-2h6u/view?usp=sharing
 
 ![image](https://user-images.githubusercontent.com/97997007/163000685-f66214cc-a902-4213-a79e-5f271aeaa389.png)
 
