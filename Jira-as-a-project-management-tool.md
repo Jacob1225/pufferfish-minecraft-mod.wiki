@@ -1,3 +1,5 @@
+Our team decided to use Jira to track the progress of the project and manage the tasks.
+
 To decide on a project management tool, we considered Jira, asana and Today. We settled on Jira due to the below reasons:
 
 1. The team's familiarity with the tool as several members of the team had previously worked with Jira
