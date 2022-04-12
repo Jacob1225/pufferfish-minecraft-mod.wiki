@@ -16,7 +16,7 @@ Link to original link: https://drive.google.com/file/d/1XQZ9zKM5UhAmLkOD_nkZAhkE
 
 **Stage 5:** A feature is ready when it is successfully merged to the main branch. The task can be marked as done on Jira and linked to the appropriate pull request for easy tracking. The whole process is continuous and every feature goes through this general workflow.
 
-Each area has been discussed in more depth in the other Wiki pages and by reviewing them, it is clear how our team connects each element and step of development with one another. We use a combination of many different tools and they all work together to create a cohesive development environment.
+Each area has been discussed in more depth in the other Wiki pages (particularly in the Implementation section) and by reviewing them, it is clear how our team connects each element and step of development with one another. We use a combination of many different tools and they all work together to create a cohesive development environment.
 
 ## Overview of the how the testing fits in our workflow:
 
