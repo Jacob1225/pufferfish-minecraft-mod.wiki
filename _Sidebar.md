@@ -5,7 +5,6 @@
 **People, Process, and Roles**
 
 * [Team Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Team-Roles)
-* [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
 * [Outline of Our Scrum Framework](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Outline-of-Our-Scrum-Framework)
 * [Self Evaluation - People, Process, Roles](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/People,-Process,-Roles-Self-Evaluation)
 
@@ -53,8 +52,9 @@
 * [Helpful Links for Minecraft Modding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Helpful-Links-for-Minecraft-Modding)
 * [Self-Evaluation - Onboarding](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Onboarding-Self-Evaluation)
 
-**Decisions for Tools**
+**Connected Elements**
 
+* [Our Workflow Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Our-Workflow-Overview)
 * [Choosing the Minecraft Forge Version](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Choosing-the-Minecraft-Forge-Version)
 * [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
 * [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
