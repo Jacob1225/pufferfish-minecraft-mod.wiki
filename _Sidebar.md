@@ -23,6 +23,11 @@
 * [ArcadeMachineBlock Class Diagram](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/ArcadeMachineBlock-Class-Diagram)
 * [Self-Evaluation - Architecture](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation-Architecture)
 
+**Design Patterns**
+* [Problems with Forge Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Problems-with-Forge-Design-Patterns)
+* [Architectural Pattern](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architectural-Design-Pattern)
+* [Gang of Four Pattern - Observer](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Gang-of-Four-Pattern---Observer)
+* [Self Evaluation - Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Design-Patterns)
 
 **Implementation**
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
@@ -32,12 +37,6 @@
 * [Deviation from Design](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deviation-from-Design)
 * [Deploying Mod on CurseForge](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deploying-Mod-on-CurseForge)
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
-
-**Design Patterns**
-* [Problems with Forge Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Problems-with-Forge-Design-Patterns)
-* [Architectural Pattern](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Architectural-Design-Pattern)
-* [Gang of Four Pattern - Observer](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Gang-of-Four-Pattern---Observer)
-* [Self Evaluation - Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Design-Patterns)
 
 **Testing**
 * [Testing Decision Making Process](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Testing-Decision-Making-Process)
