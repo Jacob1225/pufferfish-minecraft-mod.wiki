@@ -31,10 +31,11 @@
 * [Self Evaluation - Design Patterns](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Design-Patterns)
 
 **Implementation**
+* [Implementation Overview](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Implementation-Overview)
+* [Implementation Workflow](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Implementation-Workflow)
 * [Git and GitHub Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Git-and-GitHub-Instructions)
 * [Jira Instructions](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-Instructions)
 * [Connecting Jira to Github](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Connecting-Jira-to-Github)
-* [Implementation Workflow](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Implementation-Workflow)
 * [Deviation from Design](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deviation-from-Design)
 * [Deploying Mod on CurseForge](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Deploying-Mod-on-CurseForge)
 * [Self Evaluation - Implementation](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Self-Evaluation---Implementation)
