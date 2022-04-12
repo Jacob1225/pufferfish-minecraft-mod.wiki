@@ -3,7 +3,7 @@ _Note: Steps shown were done on Windows 10. Setup on other operating systems may
 <br>_If errors occur, check if you have other versions of Java JDK installed (they may conflict). Perform a clean installation of all software._
 
 # Step 1: Install Java JDK
-- Minecraft 1.12.x runs on **Java JDK 1.8**. Download and install [jdk-8u311](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html). (Default installation is acceptable)
+- Minecraft 1.16.x runs on **Java JDK 1.8**. Download and install [jdk-8u311](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html). (Default installation is acceptable)
 - Need to set path to JDK 1.8. 
 **Start Menu** > (Search) **Edit the system environment variables** > **Advanced** > **Environment Variables...** > Select the variable called '**Path**' under the **System variables** table > **Edit...** > **New** > (Type file location of installed JDK 1.8) **C:\Program Files\Java\jdk1.8.0_311\bin** > **OK**
 
