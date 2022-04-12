@@ -61,3 +61,4 @@
 * [Jira as a project management tool](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Jira-as-a-project-management-tool)
 * [CircleCI for Continuous Integration](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/CircleCI-for-Continuous-Integration)
 * [Discord for teams communications](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Discord-for-teams-communications)
+* [Self-Evaluation - Connected Elements](https://github.com/Jacob1225/pufferfish-minecraft-mod/wiki/Connected-Elements-Self-Evaluation)
